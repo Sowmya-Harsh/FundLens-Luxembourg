@@ -1,0 +1,15 @@
+# Python environment and caches
+.venv/
+__pycache__/
+
+# secrets: never commit keys
+# (.env.example with empty values IS committed, so it's not listed here)
+.env
+
+# data: PDFs are public but large, so they stay out of git
+data/zips/
+data/raw/
+data/index.csv
+
+# log files from our scripts
+logs/
